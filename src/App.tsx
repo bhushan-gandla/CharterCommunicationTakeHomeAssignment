@@ -27,7 +27,7 @@ function App() {
   const [rewards, setRewards] = useState<any>(null);
 
   useEffect(() => {
-    fetch("src/assets/mock-data.json")
+    fetch("/mock-data.json")
       .then((res) => res.json())
       .then((data) => {
         setTransactions(data);
@@ -36,7 +36,7 @@ function App() {
   }, []);
 
   const users = Array.from(
-    new Map(
+    new Map(  
       transactions.map((t) => [
         t.customerId,
         {
