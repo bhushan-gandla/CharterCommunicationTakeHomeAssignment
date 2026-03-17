@@ -1,0 +1,174 @@
+[
+  {
+    "customerId": "C001",
+    "customerName": "Tony",
+    "transactionAmount": 120.00,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-01-08T14:23:11Z"
+  },
+  {
+    "customerId": "C001",
+    "customerName": "Tony",
+    "transactionAmount": 72.50,
+    "transactionOrigin": "MOBILE",
+    "transactionTimeStamp": "2026-01-19T09:11:42Z"
+  },
+  {
+    "customerId": "C001",
+    "customerName": "Tony",
+    "transactionAmount": 45.00,
+    "transactionOrigin": "POS",
+    "transactionTimeStamp": "2026-02-06T17:45:05Z"
+  },
+  {
+    "customerId": "C001",
+    "customerName": "Tony",
+    "transactionAmount": 135.75,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-02-24T21:12:33Z"
+  },
+  {
+    "customerId": "C001",
+    "customerName": "Tony",
+    "transactionAmount": 88.20,
+    "transactionOrigin": "ATM",
+    "transactionTimeStamp": "2026-03-04T06:55:19Z"
+  },
+  {
+    "customerId": "C001",
+    "customerName": "Tony",
+    "transactionAmount": 160.40,
+    "transactionOrigin": "MOBILE",
+    "transactionTimeStamp": "2026-03-13T11:34:58Z"
+  },
+
+  {
+    "customerId": "C002",
+    "customerName": "Alice",
+    "transactionAmount": 54.25,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-01-11T15:10:27Z"
+  },
+  {
+    "customerId": "C002",
+    "customerName": "Alice",
+    "transactionAmount": 210.00,
+    "transactionOrigin": "POS",
+    "transactionTimeStamp": "2026-01-27T12:45:50Z"
+  },
+  {
+    "customerId": "C002",
+    "customerName": "Alice",
+    "transactionAmount": 99.99,
+    "transactionOrigin": "MOBILE",
+    "transactionTimeStamp": "2026-02-10T19:20:14Z"
+  },
+  {
+    "customerId": "C002",
+    "customerName": "Alice",
+    "transactionAmount": 23.35,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-02-21T03:17:29Z"
+  },
+  {
+    "customerId": "C002",
+    "customerName": "Alice",
+    "transactionAmount": 140.80,
+    "transactionOrigin": "ATM",
+    "transactionTimeStamp": "2026-03-09T08:22:10Z"
+  },
+
+  {
+    "customerId": "C003",
+    "customerName": "Raj",
+    "transactionAmount": 120.99,
+    "transactionOrigin": "POS",
+    "transactionTimeStamp": "2026-01-05T14:58:01Z"
+  },
+  {
+    "customerId": "C003",
+    "customerName": "Raj",
+    "transactionAmount": 44.95,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-01-30T16:40:37Z"
+  },
+  {
+    "customerId": "C003",
+    "customerName": "Raj",
+    "transactionAmount": 67.10,
+    "transactionOrigin": "MOBILE",
+    "transactionTimeStamp": "2026-02-14T10:19:22Z"
+  },
+  {
+    "customerId": "C003",
+    "customerName": "Raj",
+    "transactionAmount": 180.45,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-02-28T18:03:49Z"
+  },
+  {
+    "customerId": "C003",
+    "customerName": "Raj",
+    "transactionAmount": 52.00,
+    "transactionOrigin": "POS",
+    "transactionTimeStamp": "2026-03-07T07:28:55Z"
+  },
+
+  {
+    "customerId": "C004",
+    "customerName": "Maria",
+    "transactionAmount": 87.50,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-01-17T13:44:09Z"
+  },
+  {
+    "customerId": "C004",
+    "customerName": "Maria",
+    "transactionAmount": 32.99,
+    "transactionOrigin": "ATM",
+    "transactionTimeStamp": "2026-01-29T20:11:34Z"
+  },
+  {
+    "customerId": "C004",
+    "customerName": "Maria",
+    "transactionAmount": 145.00,
+    "transactionOrigin": "MOBILE",
+    "transactionTimeStamp": "2026-02-12T05:36:17Z"
+  },
+  {
+    "customerId": "C004",
+    "customerName": "Maria",
+    "transactionAmount": 76.40,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-03-03T12:08:46Z"
+  },
+
+  {
+    "customerId": "C005",
+    "customerName": "David",
+    "transactionAmount": 16.40,
+    "transactionOrigin": "ATM",
+    "transactionTimeStamp": "2026-01-09T09:15:12Z"
+  },
+  {
+    "customerId": "C005",
+    "customerName": "David",
+    "transactionAmount": 58.75,
+    "transactionOrigin": "WEB",
+    "transactionTimeStamp": "2026-02-04T14:02:25Z"
+  },
+  {
+    "customerId": "C005",
+    "customerName": "David",
+    "transactionAmount": 110.00,
+    "transactionOrigin": "POS",
+    "transactionTimeStamp": "2026-02-19T22:41:18Z"
+  },
+  {
+    "customerId": "C005",
+    "customerName": "David",
+    "transactionAmount": 39.95,
+    "transactionOrigin": "MOBILE",
+    "transactionTimeStamp": "2026-03-11T10:27:03Z"
+  }
+]
